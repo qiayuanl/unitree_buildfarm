@@ -1,0 +1,27 @@
+Format: 1.8
+Date: Wed, 26 Aug 2026 00:00:00 -0000
+Source: ros-jazzy-unitree-sdk2-ament
+Binary: ros-jazzy-unitree-sdk2-ament
+Built-For-Profiles: noudeb
+Architecture: arm64
+Version: 1.3.0-2026.12.22.17.23
+Distribution: noble
+Urgency: high
+Maintainer: Qiayuan Liao <liaoqiayuan@gamil.com>
+Changed-By: Qiayuan Liao <liaoqiayuan@gamil.com>
+Description:
+ ros-jazzy-unitree-sdk2-ament - Unitree SDK2 ament wrapper
+Changes:
+ ros-jazzy-unitree-sdk2-ament (1.3.0-2026.12.22.17.23) noble; urgency=high
+Checksums-Sha1:
+ cb2c68a021e1c70f08ced3619a21be841a6cfe5d 2567604 ros-jazzy-unitree-sdk2-ament-dbgsym_1.3.0-2026.12.22.17.23_arm64.ddeb
+ f0e95fe97079e304295cfd3412a4ea15c3941d43 9958 ros-jazzy-unitree-sdk2-ament_1.3.0-2026.12.22.17.23_arm64.buildinfo
+ 74b7d0ec748aac4c24be60f15abf474a8947b03d 2578484 ros-jazzy-unitree-sdk2-ament_1.3.0-2026.12.22.17.23_arm64.deb
+Checksums-Sha256:
+ 826dde5ba63f012390caa2057e522577cd6c43d9b5a50245f4d023a92f22e9e5 2567604 ros-jazzy-unitree-sdk2-ament-dbgsym_1.3.0-2026.12.22.17.23_arm64.ddeb
+ cfd0b765073104ab6e5d1d322d9adb05fa7031cb73c963566a857a65b08addea 9958 ros-jazzy-unitree-sdk2-ament_1.3.0-2026.12.22.17.23_arm64.buildinfo
+ 63d927bbf732ac841e5962de5f06f4bc7791da3238181609beb2f24953a12b1d 2578484 ros-jazzy-unitree-sdk2-ament_1.3.0-2026.12.22.17.23_arm64.deb
+Files:
+ f5875ebb27d1a5077325342d7f2fa01e 2567604 debug optional ros-jazzy-unitree-sdk2-ament-dbgsym_1.3.0-2026.12.22.17.23_arm64.ddeb
+ 83ab25809e227e2f578ba891b373b22f 9958 misc optional ros-jazzy-unitree-sdk2-ament_1.3.0-2026.12.22.17.23_arm64.buildinfo
+ c1ca76f3382b0d95887f5f5e29ba6de3 2578484 misc optional ros-jazzy-unitree-sdk2-ament_1.3.0-2026.12.22.17.23_arm64.deb
