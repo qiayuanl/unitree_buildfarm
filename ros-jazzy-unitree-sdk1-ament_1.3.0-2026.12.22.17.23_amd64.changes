@@ -1,0 +1,24 @@
+Format: 1.8
+Date: Wed, 26 Aug 2026 00:00:00 -0000
+Source: ros-jazzy-unitree-sdk1-ament
+Binary: ros-jazzy-unitree-sdk1-ament
+Built-For-Profiles: noudeb
+Architecture: amd64
+Version: 1.3.0-2026.12.22.17.23
+Distribution: noble
+Urgency: high
+Maintainer: Qiayuan Liao <liaoqiayuan@gamil.com>
+Changed-By: Qiayuan Liao <liaoqiayuan@gamil.com>
+Description:
+ ros-jazzy-unitree-sdk1-ament - Unitree SDK2 ament wrapper
+Changes:
+ ros-jazzy-unitree-sdk1-ament (1.3.0-2026.12.22.17.23) noble; urgency=high
+Checksums-Sha1:
+ a45f3608574f0b8237a690113c84e01bd6a69c47 9576 ros-jazzy-unitree-sdk1-ament_1.3.0-2026.12.22.17.23_amd64.buildinfo
+ 81adf2cb216a76a2c5f0ac5c696b3f062189a2c2 27920 ros-jazzy-unitree-sdk1-ament_1.3.0-2026.12.22.17.23_amd64.deb
+Checksums-Sha256:
+ 107ef16fea902ae0c1d84bf22cf70fddfd1c9b9907a21031a52774d6d56b228c 9576 ros-jazzy-unitree-sdk1-ament_1.3.0-2026.12.22.17.23_amd64.buildinfo
+ 8bb93bb607d94be37b9122dbe6ed4ee9515c685769b44585f88eaaecd534b706 27920 ros-jazzy-unitree-sdk1-ament_1.3.0-2026.12.22.17.23_amd64.deb
+Files:
+ 3a87807435fa942db85849496b5bc45e 9576 misc optional ros-jazzy-unitree-sdk1-ament_1.3.0-2026.12.22.17.23_amd64.buildinfo
+ eae7152f193ee8dd2c250202397c8f35 27920 misc optional ros-jazzy-unitree-sdk1-ament_1.3.0-2026.12.22.17.23_amd64.deb

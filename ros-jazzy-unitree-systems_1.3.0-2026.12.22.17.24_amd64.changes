@@ -4,7 +4,7 @@ Source: ros-jazzy-unitree-systems
 Binary: ros-jazzy-unitree-systems
 Built-For-Profiles: noudeb
 Architecture: amd64
-Version: 1.3.0-2026.11.30.23.05
+Version: 1.3.0-2026.12.22.17.24
 Distribution: noble
 Urgency: high
 Maintainer: Qiayuan Liao <liaoqiayuan@gmail.com>
@@ -12,7 +12,7 @@ Changed-By: Qiayuan Liao <liaoqiayuan@gmail.com>
 Description:
  ros-jazzy-unitree-systems - ROS 2 control warped interface for Unitree Robots
 Changes:
- ros-jazzy-unitree-systems (1.3.0-2026.11.30.23.05) noble; urgency=high
+ ros-jazzy-unitree-systems (1.3.0-2026.12.22.17.24) noble; urgency=high
  .
    * Export motor temperatures as state interfaces
      LowState_ carries two temperatures per motor and both were discarded. A
@@ -109,14 +109,14 @@ Changes:
      Claude-Session: https://claude.ai/code/session_01DC9goz5FxQQqX19dntZS1w
    * Contributors: qiayuanl
 Checksums-Sha1:
- 1306b07529daf61dcbb07ed5b391658005152451 2446384 ros-jazzy-unitree-systems-dbgsym_1.3.0-2026.11.30.23.05_amd64.ddeb
- c8d6a7c3d0b20b91ef4b6b90616de99fd4fbb611 20050 ros-jazzy-unitree-systems_1.3.0-2026.11.30.23.05_amd64.buildinfo
- 7b6c4874f14cb4346e72c85b764ba8d7669196dc 794294 ros-jazzy-unitree-systems_1.3.0-2026.11.30.23.05_amd64.deb
+ f2efaf1aa6a2bb3a6762aeca3e611828bfd6b053 2446330 ros-jazzy-unitree-systems-dbgsym_1.3.0-2026.12.22.17.24_amd64.ddeb
+ 54e6f30c2ef73ae9d106a8e04fde88a24c39880f 20065 ros-jazzy-unitree-systems_1.3.0-2026.12.22.17.24_amd64.buildinfo
+ a174189388b96ccb92e5ec42f83a269e3c27d919 794316 ros-jazzy-unitree-systems_1.3.0-2026.12.22.17.24_amd64.deb
 Checksums-Sha256:
- eeee5ccc68471ed2ffa9fabefc042594d753858bb9a6792ccb61fe3bf58ae172 2446384 ros-jazzy-unitree-systems-dbgsym_1.3.0-2026.11.30.23.05_amd64.ddeb
- 32800bb820bad4bf65b31e6464cf28ca80797872f05efb23cd87dbc132882bd2 20050 ros-jazzy-unitree-systems_1.3.0-2026.11.30.23.05_amd64.buildinfo
- b0f9554052500d0fba235877a0587d988afae448595921d94ec86156ce30e56c 794294 ros-jazzy-unitree-systems_1.3.0-2026.11.30.23.05_amd64.deb
+ 5ae728eb3ea566a912627462f9986833179ed70f57643b9df81e2cf08a6d4f7a 2446330 ros-jazzy-unitree-systems-dbgsym_1.3.0-2026.12.22.17.24_amd64.ddeb
+ fd637415348a9b17e9fef09601ae6d5a10c93ac5ae38e5c8d270a94769b4f992 20065 ros-jazzy-unitree-systems_1.3.0-2026.12.22.17.24_amd64.buildinfo
+ e65611485dfad5e94495fbbbf0282b5bb84b598d083f506ec91ceed8ec16c189 794316 ros-jazzy-unitree-systems_1.3.0-2026.12.22.17.24_amd64.deb
 Files:
- c235dd2aa82a6f9b8edddd0cdb65b4d3 2446384 debug optional ros-jazzy-unitree-systems-dbgsym_1.3.0-2026.11.30.23.05_amd64.ddeb
- 57eafa97c0e2346286dbdc85f25ef087 20050 misc optional ros-jazzy-unitree-systems_1.3.0-2026.11.30.23.05_amd64.buildinfo
- 5cfcbbe24d87bfdad0dc92c5426de0fe 794294 misc optional ros-jazzy-unitree-systems_1.3.0-2026.11.30.23.05_amd64.deb
+ 055099ecce0d6c23bc450cadcd2f17af 2446330 debug optional ros-jazzy-unitree-systems-dbgsym_1.3.0-2026.12.22.17.24_amd64.ddeb
+ dac33c5eb7c2fda12b9aa5c1356359e6 20065 misc optional ros-jazzy-unitree-systems_1.3.0-2026.12.22.17.24_amd64.buildinfo
+ 7fd1ba43f04a26a6939425f2e0a9b0ad 794316 misc optional ros-jazzy-unitree-systems_1.3.0-2026.12.22.17.24_amd64.deb

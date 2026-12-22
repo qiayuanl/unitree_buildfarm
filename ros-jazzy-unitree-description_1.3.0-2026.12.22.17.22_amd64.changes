@@ -1,0 +1,24 @@
+Format: 1.8
+Date: Wed, 26 Aug 2026 00:00:00 -0000
+Source: ros-jazzy-unitree-description
+Binary: ros-jazzy-unitree-description
+Built-For-Profiles: noudeb
+Architecture: amd64
+Version: 1.3.0-2026.12.22.17.22
+Distribution: noble
+Urgency: high
+Maintainer: Qiayuan Liao <liaoqiayuan@gmail.com>
+Changed-By: Qiayuan Liao <liaoqiayuan@gmail.com>
+Description:
+ ros-jazzy-unitree-description - Unitree robot description files
+Changes:
+ ros-jazzy-unitree-description (1.3.0-2026.12.22.17.22) noble; urgency=high
+Checksums-Sha1:
+ 72f6d785ff658f804973f517d152960d98d91fa5 9590 ros-jazzy-unitree-description_1.3.0-2026.12.22.17.22_amd64.buildinfo
+ de3bcf133937fe392b150467cefd4407ff49b81b 41331502 ros-jazzy-unitree-description_1.3.0-2026.12.22.17.22_amd64.deb
+Checksums-Sha256:
+ 4ab6f186b3b93de8f79d2e2ec5a91978387e0c9c6775f74fe2d2ccce63aaf12a 9590 ros-jazzy-unitree-description_1.3.0-2026.12.22.17.22_amd64.buildinfo
+ e9848e6ba768527d78a340aad6d4a235ff8ece078e63184c56f90bf4649da38e 41331502 ros-jazzy-unitree-description_1.3.0-2026.12.22.17.22_amd64.deb
+Files:
+ 8bdff988d26a30374d1929b4f41ce06d 9590 misc optional ros-jazzy-unitree-description_1.3.0-2026.12.22.17.22_amd64.buildinfo
+ 8e56a5ccd86ae8db602a5641c997c28f 41331502 misc optional ros-jazzy-unitree-description_1.3.0-2026.12.22.17.22_amd64.deb

@@ -1,103 +1,103 @@
 Package: ros-jazzy-unitree-description
 Architecture: amd64
-Version: 1.3.0-2026.11.30.23.02
+Version: 1.3.0-2026.12.22.17.22
 Priority: optional
 Section: misc
 Maintainer: Qiayuan Liao <liaoqiayuan@gmail.com>
 Installed-Size: 176274
 Depends: ros-jazzy-launch, ros-jazzy-realsense2-description, ros-jazzy-xacro
-Filename: ./ros-jazzy-unitree-description_1.3.0-2026.11.30.23.02_amd64.deb
-Size: 41331504
-MD5sum: 2723bdd1e094bbab55d1aee132ed0800
-SHA1: f9928fc5e6572d50a31d643784f75965aa415042
-SHA256: 9a768fddc6d98d7362938af62df1761e5fd7ebf4e74cc4baa0f0a0ffe09a4b79
-SHA512: 825c85abe6025d471f53fb9bdd407e0469157005d3c3f67ff14f1dce5a3cb07f7d5f05dacbfd33cc5bb9de67d365eb30d3cdc4fbc39d73c3055aaf255213d455
+Filename: ./ros-jazzy-unitree-description_1.3.0-2026.12.22.17.22_amd64.deb
+Size: 41331502
+MD5sum: 8e56a5ccd86ae8db602a5641c997c28f
+SHA1: de3bcf133937fe392b150467cefd4407ff49b81b
+SHA256: e9848e6ba768527d78a340aad6d4a235ff8ece078e63184c56f90bf4649da38e
+SHA512: 30f2d216242ca4bb193a3ad15a47b542ecb7e1e96a5424818eb5afd2d5d3862bb317d403aeb286075015caf98d490db63b668178db2b1e1b4c7354832a7402c6
 Description: Unitree robot description files
 
 Package: ros-jazzy-unitree-sdk1-ament
 Architecture: amd64
-Version: 1.3.0-2026.11.30.23.03
+Version: 1.3.0-2026.12.22.17.23
 Priority: optional
 Section: misc
 Maintainer: Qiayuan Liao <liaoqiayuan@gamil.com>
 Installed-Size: 156
-Filename: ./ros-jazzy-unitree-sdk1-ament_1.3.0-2026.11.30.23.03_amd64.deb
-Size: 27908
-MD5sum: 4f59af3acf5815b097f1fa373b690359
-SHA1: ac46ae45a4726be7b1452bd14a61e9ad20d5f5dc
-SHA256: 471e7ec54cc6d09b5bea8c4209ff4e0ad93faf14b310b6c3356cb2f151227232
-SHA512: f8f617902f337a901af334c54b7decbb2e0f63166827b92b55bf80846630f35f69df4f078b44d729a1893d6afe72ee45ed7172a4dfcb23633fe0c45ac10a5929
+Filename: ./ros-jazzy-unitree-sdk1-ament_1.3.0-2026.12.22.17.23_amd64.deb
+Size: 27920
+MD5sum: eae7152f193ee8dd2c250202397c8f35
+SHA1: 81adf2cb216a76a2c5f0ac5c696b3f062189a2c2
+SHA256: 8bb93bb607d94be37b9122dbe6ed4ee9515c685769b44585f88eaaecd534b706
+SHA512: c8f96da7e81b0f762a81fecb01ce440705d8922cb0a2d6c17b8364248176b4fb5f1fba15f7b9957eab3c8b1f7e3ed2208baa4f26746712024092a8882ea6b86e
 Description: Unitree SDK2 ament wrapper
 
 Package: ros-jazzy-unitree-sdk2-ament-dbgsym
 Package-Type: ddeb
 Architecture: amd64
-Version: 1.3.0-2026.11.30.23.04
+Version: 1.3.0-2026.12.22.17.23
 Auto-Built-Package: debug-symbols
 Priority: optional
 Section: debug
 Source: ros-jazzy-unitree-sdk2-ament
 Maintainer: Qiayuan Liao <liaoqiayuan@gamil.com>
 Installed-Size: 3540
-Depends: ros-jazzy-unitree-sdk2-ament (= 1.3.0-2026.11.30.23.04)
-Filename: ./ros-jazzy-unitree-sdk2-ament-dbgsym_1.3.0-2026.11.30.23.04_amd64.ddeb
-Size: 2561832
-MD5sum: 15936e18203817f5c0b8a41ee1fda67e
-SHA1: c9cbf2ba2ee5972f280f2efc2c680a9a0b4b6cdf
-SHA256: d97a1f731a5b9586803e945d6dcf81975e8272baca8183a44459b03fc2c09842
-SHA512: 11c4a908e20b0f962a0025e1824e0b04cd4abab28c73add6d69935e524cf50f86604f4269b8f2609aa265dc53fe3d289c255d5b05bbb393310ab4cc3563cc436
+Depends: ros-jazzy-unitree-sdk2-ament (= 1.3.0-2026.12.22.17.23)
+Filename: ./ros-jazzy-unitree-sdk2-ament-dbgsym_1.3.0-2026.12.22.17.23_amd64.ddeb
+Size: 2557198
+MD5sum: 70aedc8e164ffa338cc4f354b2bd89cb
+SHA1: c402594ff64a494e8e1bef841181312a27f545f7
+SHA256: 20b2dbb8429c6d27218f4035a90f72416c8d65ac976ac94a6cc5b69393e17a2d
+SHA512: 19fd3075e95a5b2ab750ae9f6e522df270110998e6dede1aca7d10d3c112a5ddd83d59027b232703a56506bc5a148c65fd5f78092ce20733dd79fc3ebf71c380
 Description: debug symbols for ros-jazzy-unitree-sdk2-ament
-Build-Ids: 040998fff3f17e301bacf06f4f285db71e5ac65e 4fbace193dd7e160f9de9a4a5cd57e9780a2f159
+Build-Ids: 399f40fb7eb9a0070dca34bf1f5a7f8dcbac0c03 bb6704345921e3f0c2cf5651e8945604b2bdc57f
 
 Package: ros-jazzy-unitree-sdk2-ament
 Architecture: amd64
-Version: 1.3.0-2026.11.30.23.04
+Version: 1.3.0-2026.12.22.17.23
 Priority: optional
 Section: misc
 Maintainer: Qiayuan Liao <liaoqiayuan@gamil.com>
 Installed-Size: 37250
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libstdc++6 (>= 9)
-Filename: ./ros-jazzy-unitree-sdk2-ament_1.3.0-2026.11.30.23.04_amd64.deb
-Size: 2543686
-MD5sum: a3e2b269be86b0485b5069405904bcbe
-SHA1: 0c26120a9ed8ed6d6ce612f30e316751122d50bd
-SHA256: c65dd1c7ce6486421ccfa6dca906dc0ec57b18e4e3f3c59a2a2f788da13a8e6c
-SHA512: 737f69ac31a2c91de344b6d1bc1df2e18f2c4453cdcf58fe85de676ae59b7640580e4e536c253bc5cb13c2ba23079f990e0c30c422232163a1bfa62dc83cf041
+Filename: ./ros-jazzy-unitree-sdk2-ament_1.3.0-2026.12.22.17.23_amd64.deb
+Size: 2543610
+MD5sum: 8edd2f7580ecab12a6d363253cf940f8
+SHA1: be3617126d24ebd07cdbc1297edb03f471fa9aed
+SHA256: 6334740433101ea495e118a6508989a7f972a7c4258e9654b7d3c3245bc01c2f
+SHA512: fdca380a5e0fa3564577202f9e58a5dd07e69fadc520ebda64df0ce747b00f7a1b066abe152c9ff2969bc3608548d969e6485e17ebe0c20ad4ec9bbbe04ce0f7
 Description: Unitree SDK2 ament wrapper
 
 Package: ros-jazzy-unitree-systems-dbgsym
 Package-Type: ddeb
 Architecture: amd64
-Version: 1.3.0-2026.11.30.23.05
+Version: 1.3.0-2026.12.22.17.24
 Auto-Built-Package: debug-symbols
 Priority: optional
 Section: debug
 Source: ros-jazzy-unitree-systems
 Maintainer: Qiayuan Liao <liaoqiayuan@gmail.com>
 Installed-Size: 3957
-Depends: ros-jazzy-unitree-systems (= 1.3.0-2026.11.30.23.05)
-Filename: ./ros-jazzy-unitree-systems-dbgsym_1.3.0-2026.11.30.23.05_amd64.ddeb
-Size: 2446384
-MD5sum: c235dd2aa82a6f9b8edddd0cdb65b4d3
-SHA1: 1306b07529daf61dcbb07ed5b391658005152451
-SHA256: eeee5ccc68471ed2ffa9fabefc042594d753858bb9a6792ccb61fe3bf58ae172
-SHA512: 7ff341cad27b448d87f36d789eaab70e3404f95b5e08c72199e37834204d50c89f2c8065f92df21460007a6b95ee2135c4df59683eb521cb08e6852d3e2f8213
+Depends: ros-jazzy-unitree-systems (= 1.3.0-2026.12.22.17.24)
+Filename: ./ros-jazzy-unitree-systems-dbgsym_1.3.0-2026.12.22.17.24_amd64.ddeb
+Size: 2446330
+MD5sum: 055099ecce0d6c23bc450cadcd2f17af
+SHA1: f2efaf1aa6a2bb3a6762aeca3e611828bfd6b053
+SHA256: 5ae728eb3ea566a912627462f9986833179ed70f57643b9df81e2cf08a6d4f7a
+SHA512: a44c4705d5e5afa505c50d6da6ffd7442e0c1846b40a6b9aca450d8d9c6a414f2f5b5a31913727456a6508c566ed27663b0aec689a9f6586e96dd8adfe7634d2
 Description: debug symbols for ros-jazzy-unitree-systems
-Build-Ids: ab35c6ab91e5191832d65187358472baa4f67aab
+Build-Ids: 714f584d63a89431ae6791816779fbbd049dee61
 
 Package: ros-jazzy-unitree-systems
 Architecture: amd64
-Version: 1.3.0-2026.11.30.23.05
+Version: 1.3.0-2026.12.22.17.24
 Priority: optional
 Section: misc
 Maintainer: Qiayuan Liao <liaoqiayuan@gmail.com>
-Installed-Size: 4240
+Installed-Size: 4241
 Depends: libc6 (>= 2.38), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), ros-jazzy-unitree-sdk2-ament, ros-jazzy-hardware-interface, ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-rclcpp-lifecycle, ros-jazzy-sensor-msgs, ros-jazzy-unitree-description, ros-jazzy-unitree-sdk1-ament
-Filename: ./ros-jazzy-unitree-systems_1.3.0-2026.11.30.23.05_amd64.deb
-Size: 794294
-MD5sum: 5cfcbbe24d87bfdad0dc92c5426de0fe
-SHA1: 7b6c4874f14cb4346e72c85b764ba8d7669196dc
-SHA256: b0f9554052500d0fba235877a0587d988afae448595921d94ec86156ce30e56c
-SHA512: 579fc36da35702058345e08eea08353bd0550dbb7eb975872aca8a6d5b5aa9da6f9c4e10b4be6eaeaf9ab7aa3ebfcdde1e54aea665f14e6291b26c2c3895e367
+Filename: ./ros-jazzy-unitree-systems_1.3.0-2026.12.22.17.24_amd64.deb
+Size: 794316
+MD5sum: 7fd1ba43f04a26a6939425f2e0a9b0ad
+SHA1: a174189388b96ccb92e5ec42f83a269e3c27d919
+SHA256: e65611485dfad5e94495fbbbf0282b5bb84b598d083f506ec91ceed8ec16c189
+SHA512: 66d574bc4153de8146374f925d82cc5cc7d58d609b6001d4d32a0c0aad1b485c23a7d73c91cd7cc4f58622ef9f3c558ff0fd3fa4d4e79c9f832684f2eba7973d
 Description: ROS 2 control warped interface for Unitree Robots
 
